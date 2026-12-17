@@ -34,7 +34,7 @@
 가장 간단한 방법은 `run.bat`을 더블클릭하는 것입니다.
 가상환경 생성, 패키지 설치, 앱 실행을 한 번에 처리합니다.
 
-직접 실행하려면:
+직접 실행하려면: https://dadadadadadadada123-haru-app-umm32u.streamlit.app/
 
 ```powershell
 cd "C:\Users\ASU\Documents\기본 프로젝트\haru"
